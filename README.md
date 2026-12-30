@@ -12,12 +12,18 @@
 | --- | --- | --- |
 | Windows x64 | [Windows installer](https://github.com/akgrim/GrimPORTAL/releases/latest/download/Install-GrimPORTAL.exe) | Run setup and choose the newest version. The installer also works offline. |
 | Windows x64, portable | [Portable ZIP](https://github.com/akgrim/GrimPORTAL/releases/latest/download/GrimPORTAL-windows-x64.zip) | Extract the entire archive and open **GrimPORTAL.exe**. |
-| Mac with Apple silicon | [Mac arm64 ZIP](https://github.com/akgrim/GrimPORTAL/releases/latest/download/GrimPORTAL-mac-arm64.zip) | Extract with Finder and open **Launch GrimPORTAL.command**. |
-| Mac with Intel | [Mac x64 ZIP](https://github.com/akgrim/GrimPORTAL/releases/latest/download/GrimPORTAL-mac-x64.zip) | Extract with Finder and open **Launch GrimPORTAL.command**. |
+| Mac with Apple silicon | [Mac arm64 DMG](https://github.com/akgrim/GrimPORTAL/releases/latest/download/GrimPORTAL-mac-arm64.dmg) | Open the disk image and drag **GrimPORTAL** into **Applications**. |
+| Mac with Intel | [Mac x64 DMG](https://github.com/akgrim/GrimPORTAL/releases/latest/download/GrimPORTAL-mac-x64.dmg) | Open the disk image and drag **GrimPORTAL** into **Applications**. |
 
-These are unsigned preview builds. Windows or macOS may display a security warning. The Mac packages require macOS 13 or later and have not yet been tested on a Mac. Keep the Mac launcher and its files together in a writable folder. The launcher prepares the runtime on first use.
+**Mac installation (macOS 13 or later)**
 
-[Check download hashes](https://github.com/akgrim/GrimPORTAL/releases/latest/download/SHA256SUMS.txt) · [Release notes](https://github.com/akgrim/GrimPORTAL/releases/latest)
+1. If the preview is running, choose **Quit GrimPORTAL**. Closing its window keeps sharing active.
+2. Open the DMG for your Mac, drag **GrimPORTAL** to **Applications**, then eject the disk image.
+3. Open **GrimPORTAL** from Applications. You no longer need to run a Terminal command. Keep your existing shared folders.
+
+The Windows preview is unsigned. The Mac app is ad hoc signed and has no Apple Developer ID signature or notarization. Your system may display a security warning or block launch. The older Mac ZIPs are retained for compatibility.
+
+[Mac DMG checksums](https://github.com/akgrim/GrimPORTAL/releases/latest/download/SHA256SUMS-mac.txt) · [Windows and legacy ZIP checksums](https://github.com/akgrim/GrimPORTAL/releases/latest/download/SHA256SUMS.txt) · [Release notes](https://github.com/akgrim/GrimPORTAL/releases/latest)
 
 ## Start a family portal
 
